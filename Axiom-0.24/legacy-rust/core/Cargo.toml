@@ -1,0 +1,9 @@
+[package]
+name="axiom"
+version="0.19.0"
+edition="2021"
+[dependencies]
+chess="3.2"
+[profile.release]
+lto="thin"
+codegen-units=1
